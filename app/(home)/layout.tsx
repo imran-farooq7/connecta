@@ -30,7 +30,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
       <body>
         <Navigation />
-        <main className="pt-16 container mx-auto px-4">{children}</main>
+        <main className="pt-16">{children}</main>
       </body>
     </html>
   );

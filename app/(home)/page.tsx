@@ -1,7 +1,9 @@
+import { HeroSection } from "@/components/home/sections/hero-section";
+
 const HomePage = () => {
   return (
     <div className="bg-linear-to-b min-h-screen from-white to-gray-50">
-      {/* <HeroSection /> */}
+      <HeroSection />
       {/* <StatsSection /> */}
       {/* <FeaturesSection /> */}
       {/* <HowItWorksSection /> */}
