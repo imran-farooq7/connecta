@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "@/app/globals.css";
 import { Navigation } from "@/components/home/layout/nav-bar";
+import { Footer } from "@/components/home/layout/footer";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,6 +32,7 @@ export default function RootLayout({
       <body>
         <Navigation />
         <main className="pt-16">{children}</main>
+        <Footer />
       </body>
     </html>
   );
