@@ -1,5 +1,6 @@
 import { FeaturesSection } from "@/components/home/sections/features-section";
 import { HeroSection } from "@/components/home/sections/hero-section";
+import { TestimonialsSection } from "@/components/home/sections/testimonials-section";
 
 const HomePage = () => {
   return (
@@ -8,7 +9,7 @@ const HomePage = () => {
       {/* <StatsSection /> */}
       <FeaturesSection />
       {/* <HowItWorksSection /> */}
-      {/* <TestimonialsSection /> */}
+      <TestimonialsSection />
       {/* <CTASection /> */}
     </div>
   );
